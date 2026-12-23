@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+/outputs/
+/images/
+/prompts*.jsonl
+/predictions*.jsonl
