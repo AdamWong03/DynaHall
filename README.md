@@ -94,3 +94,9 @@ Across the two splits, each of object existence, counting, color and relations c
   year={2026}
 }
 ```
+
+## License
+
+- Evaluation code (`*.py`) is released under the MIT License; see [LICENSE](LICENSE).
+- DynaHall benchmark questions, labels, splits, human-validation records, and the attribute-subtype control data created by the authors are released under CC BY 4.0; see [LICENSE-DATA](LICENSE-DATA).
+- Images and upstream annotations from COCO and GQA are not included and remain subject to their respective licenses and terms. The licenses above do not override those terms.

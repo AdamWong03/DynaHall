@@ -1,0 +1,21 @@
+DynaHall benchmark data and annotations
+Copyright (c) 2026 DynaHall contributors
+
+The DynaHall benchmark questions, labels, evaluation splits, human-validation
+records, attribute-subtype control data, and original packaging created by the
+DynaHall authors are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0), to the extent permitted by the licenses and
+terms of the underlying source datasets.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source images are not included in this repository. COCO and GQA images and any
+upstream annotations remain subject to their respective licenses and terms.
+This data license does not grant rights to third-party images or override
+upstream terms.
+
+Attribution: please cite
+"Before the Token Commits: Trajectory-Level Benchmarking of Visual
+Hallucinations in Diffusion VLMs" (Wang et al., arXiv:2609.34772) and
+acknowledge COCO and GQA.
